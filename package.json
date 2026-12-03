@@ -18,7 +18,7 @@
 	},
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/mailmergic/n8n-nodes-mailmergic.git"
+		"url": "git+https://github.com/mailmergic/n8n-nodes-mailmergic.git"
 	},
 	"scripts": {
 		"build": "n8n-node build",
