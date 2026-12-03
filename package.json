@@ -1,0 +1,56 @@
+{
+	"name": "n8n-nodes-mailmergic",
+	"version": "0.1.0",
+	"description": "PDF mail merge for n8n: fill in your MailMergic templates (PDF, Word, Excel) with data and email the finished documents",
+	"license": "MIT",
+	"homepage": "https://mailmergic.com",
+	"keywords": [
+		"n8n-community-node-package",
+		"mailmergic",
+		"pdf mail merge",
+		"mail merge",
+		"document generation",
+		"pdf"
+	],
+	"author": {
+		"name": "MailMergic GmbH",
+		"email": "support@mailmergic.com"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/mailmergic/n8n-nodes-mailmergic.git"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"release": "n8n-node release",
+		"prepublishOnly": "n8n-node prerelease",
+		"test": "node --test test/*.test.cjs"
+	},
+	"files": [
+		"dist"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/MailMergicApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/MailMergic/MailMergic.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "0.58.9",
+		"eslint": "9.39.4",
+		"prettier": "3.8.3",
+		"release-it": "20.2.0",
+		"typescript": "5.9.3"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}
