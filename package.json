@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-mailmergic",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "PDF mail merge for n8n: fill in your MailMergic templates (PDF, Word, Excel) with data and email the finished documents",
 	"license": "MIT",
 	"homepage": "https://mailmergic.com",
